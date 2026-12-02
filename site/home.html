@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Threatened Amphibians in Québec: Home</title>
+  <style>
+    :root { --green: #1e341b; --sage: #e8edea; --ink: #111; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--sage); line-height: 1.5; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 28px 18px 40px; }
+    header { text-align: center; margin-bottom: 22px; }
+    .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--green); margin: 0 0 6px; }
+    h1 { margin: 0; font-size: clamp(28px, 4.6vw, 46px); line-height: 1.12; color: var(--green); }
+    .lead { max-width: 680px; margin: 12px auto 0; font-size: clamp(16px, 2vw, 19px); color: #0b1a08; }
+    .card { background: #fff; border-radius: 14px; padding: 20px 22px; box-shadow: 0 2px 10px rgba(0,0,0,.12); margin-bottom: 16px; }
+    .big { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+    .big .num { font-size: clamp(48px, 9vw, 84px); font-weight: 800; color: #b3541e; line-height: 1; }
+    .big p { margin: 0; flex: 1 1 260px; font-size: 18px; }
+    .big small { display: block; color: #333; font-size: 13px; margin-top: 4px; }
+    h2 { margin: 0 0 12px; font-size: 22px; color: var(--green); }
+    .animals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    figure { margin: 0; }
+    figure img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; background: #e7ece3; }
+    figcaption { margin-top: 8px; font-size: 15px; line-height: 1.3; }
+    figcaption b { display: block; }
+    figcaption span { color: #333; font-size: 13px; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; text-align: center; }
+    .stat b { display: block; font-size: clamp(28px, 5vw, 40px); color: var(--green); line-height: 1.1; }
+    .stat span { font-size: 14px; color: #222; }
+    .ask { text-align: center; }
+    .ask p { margin: 0 0 16px; font-size: 18px; }
+    .go { display: inline-block; background: var(--green); color: #fff; text-decoration: none; font-weight: 800; font-size: 20px; padding: 14px 38px; border-radius: 999px; }
+    .go:hover, .go:focus-visible { outline: 4px solid #ffb000; outline-offset: 3px; }
+    footer { text-align: center; font-size: 12px; color: #1d2b19; margin-top: 18px; }
+    footer a { color: inherit; }
+    @media (max-width: 640px) {
+      .animals { grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+      figcaption { font-size: 12px; } figcaption span { display: none; }
+      .stats { gap: 6px; } .stat span { font-size: 12px; }
+      .card { padding: 16px 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Threatened amphibians and protected areas in Québec</h1>
+      <p class="lead">Amphibians are the most threatened group of vertebrates in the world. Which of their habitat in Québec is protected, and which is not?</p>
+    </header>
+
+    <section class="card big" aria-label="The situation">
+      <div class="num">2 in 5</div>
+      <p><b>amphibian species worldwide are threatened with extinction.</b> That makes them the most threatened group of vertebrates on Earth.
+        <small>Source: IUCN, 2023.</small></p>
+    </section>
+
+    <section class="card" aria-label="The three amphibians">
+      <h2>Three amphibians that Québec lists as at risk</h2>
+      <div class="animals">
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Western_Chorus_Frog_(25619495865).jpg?width=500" alt="A Western chorus frog" loading="lazy" onerror="this.hidden=true">
+          <figcaption><b>Western chorus frog</b><span>Threatened in Québec</span></figcaption>
+        </figure>
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Northern_Spring_Salamander_(Gyrinophilus_porphyriticus_porphyriticus).jpg?width=500" alt="A Northern spring salamander" loading="lazy" onerror="this.hidden=true">
+          <figcaption><b>Northern spring salamander</b><span>Vulnerable in Québec</span></figcaption>
+        </figure>
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Desmognathus_ochrophaeus.jpg?width=500" alt="An Allegheny Mountain dusky salamander" loading="lazy" onerror="this.hidden=true">
+          <figcaption><b>Allegheny Mountain dusky salamander</b><span>Threatened in Québec</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="card" aria-label="What the map found">
+      <h2>What my map shows</h2>
+      <div class="stats">
+        <div class="stat"><b>571</b><span>habitat sites, in 5 regions</span></div>
+        <div class="stat"><b>119</b><span>overlap a protected area</span></div>
+        <div class="stat"><b>10.6%</b><span>of the habitat area is protected</span></div>
+      </div>
+    </section>
+
+    <section class="card ask">
+      <p>Click a habitat to see whether it is protected and, if not, where the nearest protected area is.</p>
+      <a class="go" href="index.html">Take me to the map</a>
+    </section>
+
+    <footer>
+      Data: Données Québec (CDPNQ, MELCCFP, MRNF), CC BY 4.0. Photos: Wikimedia Commons (Mark Nenadov and Peter Paplanus, CC BY 2.0; Pfinge). Full credits are in the map's “i” panel.
+    </footer>
+  </main>
+</body>
+</html>
