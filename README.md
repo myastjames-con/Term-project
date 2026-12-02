@@ -1,5 +1,7 @@
 https://myastjames-con.github.io/Term-project/site/
 
+https://github.com/myastjames-con/Term-project 
+
 This is the README for my final project (A4). The map covers five Québec regions, shows three at-risk amphibians (the Western chorus frog, the Northern spring salamander and the Allegheny Mountain dusky salamander) and ranks their habitats by how much of their area is protected. The A3 feature (the nearest protected area), its tests and its results are further down, under "A3 feature", and the Lab 9 feature (what the map remembers) is at the bottom.
 
 ## GEOG 464: Threatened amphibians and protected areas in Québec
